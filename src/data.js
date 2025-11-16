@@ -89,9 +89,10 @@ export const cvData = {
 
   additionalSections: {
     certifications: [
-      'SQL - Beginner to Advanced - Code Basics (2025)',
-      'Excel - Mother of Business - Code Basics (2024)',
-      'Complete Excel Mastery: Microsoft Excel Beginner - Udemy (2023)',
+      'Microsoft Power BI - The Practical Guide - Academind by Manuel Lorenz (2025)',
+      'Technical SEO for WordPress - Udemy (2020)',
+      'The Complete SEO Bootcamp 2025 - Udemy (2022)',
+      'Google Digital Marketing & E-commerce Professional Certificate - Coursera (2023)',
     ],
     languages: ['English - Native', 'Other Language - Proficiency Level'],
     interests: 'Music and Playing Keyboard',
