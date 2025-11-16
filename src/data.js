@@ -11,7 +11,7 @@ export const cvData = {
   },
 
   personalStatement:
-    "A concise personal statement (2-3 sentences) highlighting your key strengths, experience, and what you're looking for in your next role. Tailor this to the type of position you're seeking.",
+    'Results-driven Digital Marketer with experience in SEO, web optimisation, and analytics. I help businesses grow their online visibility and engagement through data-led strategies.',
 
   experience: [
     {
